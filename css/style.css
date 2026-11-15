@@ -1,0 +1,22 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #EEECF1;
+  color: #0C0C0E;
+}
+
+h1,
+h2 {
+  font-family: "Instrument Serif", serif;
+}
+
+.bg-paars {
+  background-color: #4D1779;
+}
+
+.text-paars {
+  color: #4D1779;
+}
+
+.bg-zwart {
+  background-color: #0C0C0E;
+}
