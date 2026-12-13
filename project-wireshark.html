@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Henri | Wireshark-trace</title>
+  <meta name="description" content="Netwerkverkeer opgevangen en bekeken met Wireshark, voor het vak Datacom &amp; Netwerken.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#4D1779">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body class="bg-white text-[#0C0C0E] dark:bg-zinc-950 dark:text-zinc-100">
+ 
+  <div class="max-w-6xl mx-auto px-4">
+ 
+    <header class="flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-4 border-b border-zinc-300 dark:border-zinc-700">
+      <a href="index.html"><img src="images/logo-vxi3.svg" width="240" height="212" alt="VXI3 Collective, naar de homepagina" class="w-14 dark:rounded-lg dark:bg-zinc-100 dark:p-1"></a>
+ 
+      <button type="button" id="modus-knop" class="ml-auto lg:ml-0 lg:order-last cursor-pointer rounded-lg border border-zinc-400 dark:border-zinc-600 px-3 py-2 text-sm hover:bg-zinc-200 dark:hover:bg-zinc-800 focus-visible:outline-2">Donkere modus</button>
+ 
+      <input type="checkbox" id="menu-knop" class="peer sr-only">
+      <label for="menu-knop" class="inline-flex items-center gap-2 cursor-pointer rounded-lg border border-zinc-400 dark:border-zinc-600 px-3 py-2 text-sm peer-focus-visible:outline-2 md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+        Menu
+      </label>
+ 
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block lg:ml-auto lg:w-auto">
+        <ul class="flex flex-col md:flex-row md:gap-2 text-sm uppercase tracking-widest">
+          <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Home</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Portfolio</a>
+            <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 p-2 shadow group-hover:block group-focus-within:block">
+              <li><a href="project-webwiz.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Webwiz</a></li>
+              <li><a href="project-windows-server.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Windows Server</a></li>
+              <li><a href="project-gaming-hub.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Gaming hub</a></li>
+              <li><a href="project-portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Portfolio-website</a></li>
+              <li><a href="project-wireshark.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-purple-100 dark:bg-purple-950 text-[#4D1779] dark:text-purple-300 font-semibold">Wireshark-trace</a></li>
+              <li><a href="project-jobmarkt.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Jobmarkt research</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+ 
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 py-8">
+ 
+      <main class="lg:col-span-2">
+        <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm text-zinc-600 dark:text-zinc-400 hover:underline mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" /></svg>
+          Terug naar portfolio
+        </a>
+ 
+        <h1 class="text-4xl md:text-5xl tracking-tight mb-4">Wireshark-trace</h1>
+        <p class="max-w-2xl leading-relaxed text-zinc-600 dark:text-zinc-400 mb-8">
+          Voor het vak Datacom &amp; Netwerken maakte ik een trace met Wireshark. Met dit programma vang je het verkeer op dat over je netwerkkaart gaat, zodat je pakket per pakket kunt bekijken wat er in een netwerk gebeurt.
+        </p>
+        <figure class="mb-8">
+          <img src="images/wireshark-trace.webp" width="1200" height="280" alt="Een lijst met pakketten in Wireshark met de kolommen nummer, tijd, bron, bestemming, protocol, lengte en info, met onder andere TCP-, TLS-, UDP- en ARP-pakketten." class="w-full rounded-lg border border-zinc-300 dark:border-zinc-700">
+          <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Een deel van mijn trace in Wireshark, met TCP-, TLS-, UDP- en ARP-pakketten</figcaption>
+        </figure>
+        <h2 class="text-3xl tracking-tight mb-4">Wat ik gedaan heb</h2>
+        <p class="max-w-2xl leading-relaxed text-zinc-600 dark:text-zinc-400 mb-6">
+          Ik startte een opname in Wireshark op mijn eigen computer en liet die een korte tijd lopen. Daarna stopte ik de opname en bewaarde ik ze als een pcapng-bestand. Dat bestand leverde ik in via Digitap.
+        </p>
+        <p class="max-w-2xl leading-relaxed text-zinc-600 dark:text-zinc-400 mb-6">
+          In de lijst zie je voor elk pakket het bron- en bestemmingsadres, het protocol en een korte uitleg. Ik zag verschillende protocollen langskomen: TCP en TLS voor beveiligde verbindingen met poort 443, UDP voor een broadcast in het lokale netwerk en ARP, waarmee een toestel vraagt welk MAC-adres bij een IP-adres hoort.
+        </p>
+        <h2 class="text-3xl tracking-tight mb-4">Wat ik geleerd heb</h2>
+        <p class="max-w-2xl leading-relaxed text-zinc-600 dark:text-zinc-400 mb-8">
+          Door de trace begrijp ik beter hoe de lagen van een netwerk samenwerken. Achter elke website die je opent zitten tientallen kleine pakketten. Ik leerde ook dat je voorzichtig moet zijn met een trace, want er staan adressen in die niet publiek horen. Daarom toon ik hier enkel lokale adressen.
+        </p>
+      </main>
+ 
+      <aside class="bg-slate-50 dark:bg-zinc-900 rounded-lg p-6">
+        <div class="flex items-center lg:flex-col lg:items-start gap-4 mb-6">
+          <img src="images/henri-portret.webp" width="320" height="427" alt="Henri in een zwart pak en das" class="size-24 lg:size-40 shrink-0 rounded-full object-cover">
+          <div>
+            <h2 class="text-2xl tracking-tight mb-2">Over mij</h2>
+            <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">Ik ben Henri, student systeem- en netwerkbeheer aan AP Hogeschool. Heb je een vraag over dit project of over mijn opleiding? Stuur me gerust een bericht.</p>
+          </div>
+        </div>
+        <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-[#4D1779] dark:bg-purple-700 text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+          Contacteer mij
+        </a>
+      </aside>
+ 
+    </div>
+ 
+    <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-zinc-300 dark:border-zinc-700 py-6 text-sm text-zinc-600 dark:text-zinc-400">
+      <p>&copy; <span data-jaar>2026</span> Henri Blaise Mispa &middot; <a href="mailto:henriblaisemispa@gmail.com" class="underline hover:text-[#4D1779] dark:hover:text-purple-300">henriblaisemispa@gmail.com</a></p>
+      <ul class="flex gap-2">
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><path d="M17.5 6.5h.01" /></svg><span class="sr-only">Instagram</span></a></li>
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg><span class="sr-only">GitHub</span></a></li>
+      </ul>
+    </footer>
+ 
+  </div>
+ 
+</body>
+</html>
+ 

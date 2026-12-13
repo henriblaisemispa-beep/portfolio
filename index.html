@@ -4,106 +4,131 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Henri | Home</title>
-  <meta name="description" content="Henri uit Antwerpen, student systeem- en netwerkbeheer aan AP Hogeschool en oprichter van VXI3 Collective. Bekijk mijn werk en neem contact op.">
+  <meta name="description" content="Henri uit Antwerpen, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn schoolprojecten over netwerken, servers en webtechnologie.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#4D1779">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/script.js"></script>
 </head>
-<body>
+<body class="bg-white text-[#0C0C0E] dark:bg-zinc-950 dark:text-zinc-100">
  
   <div class="max-w-6xl mx-auto px-4">
  
-    <header class="flex flex-wrap items-center justify-between gap-y-2 py-4 border-b border-zinc-300">
-      <a href="index.html"><img src="images/logo.png" width="240" height="212" alt="VXI3 Collective, naar de homepagina" class="w-14"></a>
+    <header class="flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-4 border-b border-zinc-300 dark:border-zinc-700">
+      <a href="index.html"><img src="images/logo-vxi3.svg" width="240" height="212" alt="VXI3 Collective, naar de homepagina" class="w-14 dark:rounded-lg dark:bg-zinc-100 dark:p-1"></a>
+ 
+      <button type="button" id="modus-knop" class="ml-auto lg:ml-0 lg:order-last cursor-pointer rounded-lg border border-zinc-400 dark:border-zinc-600 px-3 py-2 text-sm hover:bg-zinc-200 dark:hover:bg-zinc-800 focus-visible:outline-2">Donkere modus</button>
  
       <input type="checkbox" id="menu-knop" class="peer sr-only">
-      <label for="menu-knop" class="inline-flex items-center gap-2 cursor-pointer rounded-lg border border-zinc-400 px-3 py-2 text-sm peer-focus-visible:outline-2 md:hidden">
+      <label for="menu-knop" class="inline-flex items-center gap-2 cursor-pointer rounded-lg border border-zinc-400 dark:border-zinc-600 px-3 py-2 text-sm peer-focus-visible:outline-2 md:hidden">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
         Menu
       </label>
  
-      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block lg:w-auto">
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block lg:ml-auto lg:w-auto">
         <ul class="flex flex-col md:flex-row md:gap-2 text-sm uppercase tracking-widest">
-          <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-purple-100 text-paars font-semibold">Home</a></li>
-          <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200">Portfolio</a></li>
-          <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200">Project</a></li>
-          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200">Contact</a></li>
+          <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-purple-100 dark:bg-purple-950 text-[#4D1779] dark:text-purple-300 font-semibold">Home</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Portfolio</a>
+            <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 p-2 shadow group-hover:block group-focus-within:block">
+              <li><a href="project-webwiz.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Webwiz</a></li>
+              <li><a href="project-windows-server.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Windows Server</a></li>
+              <li><a href="project-gaming-hub.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Gaming hub</a></li>
+              <li><a href="project-portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Portfolio-website</a></li>
+              <li><a href="project-wireshark.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Wireshark-trace</a></li>
+              <li><a href="project-jobmarkt.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Jobmarkt research</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-zinc-200 dark:hover:bg-zinc-800">Contact</a></li>
         </ul>
       </nav>
     </header>
  
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 py-8">
  
-      <main class="lg:col-span-2">
+      <main class="lg:col-span-3">
  
-        <section class="bg-[url(../images/sfeer-1.jpg)] bg-cover bg-center bg-zinc-500 bg-blend-multiply rounded-lg px-6 py-24 md:py-40 text-center">
-          <p class="text-sm font-semibold uppercase tracking-widest text-zinc-100 mb-3">VXI3 Collective</p>
-          <h1 class="text-4xl md:text-6xl tracking-tight text-white">Henri, webdesign en netwerken</h1>
+        <section class="bg-[url(../images/netwerk-hero.webp)] bg-cover bg-center bg-zinc-500 bg-blend-multiply rounded-lg px-6 py-24 md:py-40 text-center">
+          <p class="text-sm font-semibold uppercase tracking-widest text-zinc-100 mb-3">AP Hogeschool Antwerpen</p>
+          <h1 class="text-4xl md:text-6xl tracking-tight text-white">Henri, systeem- en netwerkbeheer</h1>
         </section>
  
         <section class="text-center py-10">
-          <p class="text-sm font-semibold uppercase tracking-widest text-paars mb-2">Student systeem- en netwerkbeheer</p>
-          <h2 class="text-3xl md:text-4xl tracking-tight mb-4">Ik bouw websites die kloppen, van ontwerp tot netwerk</h2>
-          <p class="max-w-2xl mx-auto leading-relaxed text-zinc-600 mb-6">
-            Ik studeer systeem- en netwerkbeheer aan AP Hogeschool in Antwerpen. Met mijn bedrijf
-            VXI3 Collective maak ik websites en social media voor klanten.
+          <p class="text-sm font-semibold uppercase tracking-widest text-[#4D1779] dark:text-purple-300 mb-2">Student systeem- en netwerkbeheer</p>
+          <h2 class="text-3xl md:text-4xl tracking-tight mb-4">Ik leer netwerken en servers opbouwen, van kabel tot domein</h2>
+          <p class="max-w-2xl mx-auto leading-relaxed text-zinc-600 dark:text-zinc-400 mb-6">
+            Ik studeer systeem- en netwerkbeheer aan AP Hogeschool in Antwerpen. In mijn opleiding leer ik hoe een netwerk in elkaar zit, van de kabels in een rack tot de servers die alles beheren.
+          </p>
+          <p class="max-w-2xl mx-auto leading-relaxed text-zinc-600 dark:text-zinc-400 mb-6">
+            Op deze website toon ik wat ik dit jaar gemaakt heb. Je vindt er een bekabelingsplan in Packet Tracer, een Windows Server-labo in VMware, een groepsproject voor school, een Wireshark-trace, een onderzoek naar de jobmarkt en deze portfoliowebsite zelf. Bij elk project leg ik uit wat ik gedaan heb en wat ik eruit geleerd heb.
           </p>
           <div class="flex flex-col sm:flex-row sm:justify-center gap-4">
-            <a href="portfolio.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-paars text-white">
+            <a href="portfolio.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-[#4D1779] dark:bg-purple-700 text-white">
               Bekijk werk
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
-            <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-zwart text-white">
+            <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-[#0C0C0E] dark:bg-zinc-700 text-white">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
               Contact
             </a>
           </div>
         </section>
  
-        <article class="grid grid-cols-1 sm:grid-cols-2 overflow-hidden rounded-lg bg-white shadow-sm">
-          <img src="images/sfeer-2.jpg" width="1600" height="900" alt="Paars patroon met het logo van VXI3 Collective" class="aspect-video sm:aspect-auto w-full h-full object-cover">
+        <article class="grid grid-cols-1 sm:grid-cols-2 overflow-hidden rounded-lg bg-slate-50 dark:bg-zinc-900 shadow-sm">
+          <img src="images/netwerk-rack.webp" width="1324" height="990" alt="Een zilveren netwerkrack in een serverruimte met switches, patchpanelen en servers, verbonden met blauwe en grijze netwerkkabels" loading="lazy" class="aspect-video sm:aspect-auto w-full h-full object-cover">
           <div class="p-6">
-            <h2 class="text-2xl tracking-tight mb-3">Wat ik voor je doe</h2>
-            <ul class="flex flex-col gap-2 mb-6 text-zinc-600">
-              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-paars" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Websites ontwerpen en bouwen</li>
-              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-paars" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Social media content maken</li>
-              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-paars" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Netwerken opzetten en beheren</li>
+            <h2 class="text-2xl tracking-tight mb-3">Wat ik leer</h2>
+            <ul class="flex flex-col gap-2 mb-6 text-zinc-600 dark:text-zinc-400">
+              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#4D1779] dark:text-purple-300" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Netwerken bekabelen en documenteren</li>
+              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#4D1779] dark:text-purple-300" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Windows Server installeren en beheren</li>
+              <li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-[#4D1779] dark:text-purple-300" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg> Websites bouwen met HTML en Tailwind</li>
             </ul>
-            <a href="project.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-paars text-white">
+            <a href="project-webwiz.html" class="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 bg-[#4D1779] dark:bg-purple-700 text-white">
               Bekijk project
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
           </div>
         </article>
+
+        <section class="py-10">
+          <h2 class="text-3xl tracking-tight mb-4">Mijn opleiding</h2>
+          <p class="leading-relaxed text-zinc-600 dark:text-zinc-400 mb-4">
+            Ik volg het graduaat Systeem- en Netwerkbeheer aan AP Hogeschool in Antwerpen. In deze opleiding leer ik hoe de IT-omgeving van een bedrijf werkt en hoe je die opbouwt, beheert en beveiligt. Het is een praktische opleiding: in de labo's werk ik zelf met echte toestellen, virtuele machines en programma's zoals Packet Tracer en VMware.
+          </p>
+          <p class="leading-relaxed text-zinc-600 dark:text-zinc-400 mb-4">
+            In het vak Datacom &amp; Netwerken leer ik hoe een netwerk in elkaar zit. Ik leer werken met kabels, switches en routers, en ik leer IP-adressen en subnetten berekenen. In Serverbeheer werk ik met Windows Server. Daar leer ik hoe je een server installeert, gebruikers en groepen beheert en een domein opzet met Active Directory.
+          </p>
+          <p class="leading-relaxed text-zinc-600 dark:text-zinc-400 mb-4">
+            In Webtechnologie leer ik websites bouwen met HTML, Tailwind en een beetje JavaScript. Deze portfoliowebsite is daar het resultaat van. In Projectvaardigheden werk ik samen met medestudenten aan een groter project. Daar leer ik plannen, taken verdelen en mijn werk voorstellen.
+          </p>
+          <h2 class="text-3xl tracking-tight mb-4 mt-8">Waarom deze website</h2>
+          <p class="leading-relaxed text-zinc-600 dark:text-zinc-400 mb-4">
+            Op deze website verzamel ik wat ik dit jaar gemaakt en geleerd heb. Bij elk project vind je een korte uitleg, schermafbeeldingen van mijn werk en wat ik eruit geleerd heb. Zo kan je zien hoe ik stap voor stap groei als toekomstige systeem- en netwerkbeheerder.
+          </p>
+          <p class="leading-relaxed text-zinc-600 dark:text-zinc-400 mb-4">
+            Later wil ik graag werken in een IT-team waar ik netwerken en servers mee beheer. Heb je een vraag over mijn projecten of over mijn opleiding? Neem dan gerust contact met me op via de contactpagina.
+          </p>
+        </section>
  
       </main>
  
-      <aside class="bg-white rounded-lg p-6">
-        <div class="flex items-center lg:flex-col lg:items-start gap-4 mb-6">
-          <img src="images/henri.jpg" width="600" height="800" alt="Henri in een zwart pak en das" class="size-24 lg:size-40 shrink-0 rounded-full object-cover">
-          <div>
-            <h2 class="text-2xl tracking-tight mb-2">Over mij</h2>
-            <p class="text-sm leading-relaxed text-zinc-600">Ik ben Henri uit Antwerpen. Ik combineer mijn studie netwerkbeheer met mijn eigen bedrijf in webdesign en social media.</p>
-          </div>
-        </div>
-        <p class="text-sm font-semibold uppercase tracking-widest text-zinc-600 mb-2">Socials</p>
-        <ul class="flex gap-2">
-        <li><a href="#" class="inline-flex rounded-lg border border-zinc-300 p-2 text-paars hover:bg-zinc-100"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><path d="M17.5 6.5h.01" /></svg><span class="sr-only">Instagram</span></a></li>
-        <li><a href="#" class="inline-flex rounded-lg border border-zinc-300 p-2 text-paars hover:bg-zinc-100"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg><span class="sr-only">LinkedIn</span></a></li>
-        <li><a href="#" class="inline-flex rounded-lg border border-zinc-300 p-2 text-paars hover:bg-zinc-100"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg><span class="sr-only">GitHub</span></a></li>
-      </ul>
-      </aside>
  
     </div>
  
-    <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-zinc-300 py-6 text-sm text-zinc-600">
-      <p>&copy; 2026 &middot; Henri &middot; <a href="mailto:henriblaisemispa@gmail.com" class="underline hover:text-paars">henriblaisemispa@gmail.com</a></p>
+    <footer class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-zinc-300 dark:border-zinc-700 py-6 text-sm text-zinc-600 dark:text-zinc-400">
+      <p>&copy; <span data-jaar>2026</span> Henri Blaise Mispa &middot; <a href="mailto:henriblaisemispa@gmail.com" class="underline hover:text-[#4D1779] dark:hover:text-purple-300">henriblaisemispa@gmail.com</a></p>
       <ul class="flex gap-2">
-        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 hover:bg-zinc-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><path d="M17.5 6.5h.01" /></svg><span class="sr-only">Instagram</span></a></li>
-        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 hover:bg-zinc-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg><span class="sr-only">LinkedIn</span></a></li>
-        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 hover:bg-zinc-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg><span class="sr-only">GitHub</span></a></li>
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><path d="M17.5 6.5h.01" /></svg><span class="sr-only">Instagram</span></a></li>
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="#" class="inline-flex rounded-lg p-2 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg><span class="sr-only">GitHub</span></a></li>
       </ul>
     </footer>
  

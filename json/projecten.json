@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Webwiz bekabeling",
+        "samenvatting": "Een plan voor gestructureerde bekabeling en een netwerkrack, uitgewerkt in Packet Tracer.",
+        "afbeelding": "images/webwiz-plattegrond.webp",
+        "alt": "De plattegrond van het kantoorgebouw van Webwiz in Packet Tracer met alle toestellen",
+        "link": "project-webwiz.html"
+    },
+    {
+        "titel": "Windows Server-labo",
+        "samenvatting": "Windows Server 2025 geïnstalleerd in VMware en gepromoveerd tot domeincontroller.",
+        "afbeelding": "images/windows-gebruikers-groepen.webp",
+        "alt": "Het venster Lokale gebruikers en groepen in Windows met de groep Administrators geselecteerd",
+        "link": "project-windows-server.html"
+    },
+    {
+        "titel": "Gaming hub voor school",
+        "samenvatting": "Een groepsproject: een gaming hub in Apple-stijl met minigames over de lessen.",
+        "afbeelding": "images/gaming-hub-home.webp",
+        "alt": "Het startscherm van AP Arcade met de minigames per vak",
+        "link": "project-gaming-hub.html"
+    },
+    {
+        "titel": "Mijn portfoliowebsite",
+        "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en een beetje JavaScript.",
+        "afbeelding": "images/portfolio-kaartje.webp",
+        "alt": "De startpagina van mijn portfolio in de donkere stand met een foto van een serverruimte",
+        "link": "project-portfolio.html"
+    },
+    {
+        "titel": "Wireshark-trace",
+        "samenvatting": "Netwerkverkeer opgevangen en bekeken met Wireshark, pakket per pakket.",
+        "afbeelding": "images/wireshark-trace.webp",
+        "alt": "Een lijst met pakketten in Wireshark met TCP-, TLS-, UDP- en ARP-pakketten",
+        "link": "project-wireshark.html"
+    },
+    {
+        "titel": "Jobmarkt research",
+        "samenvatting": "Onderzoek naar vacatures voor een systeem- en netwerkbeheerder.",
+        "afbeelding": "images/jobmarkt-vacature.webp",
+        "alt": "Een vacature voor netwerk- en infrastructuurbeheerder",
+        "link": "project-jobmarkt.html"
+    }
+]
